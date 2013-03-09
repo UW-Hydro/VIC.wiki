@@ -73,7 +73,7 @@ At some point you may decide that you want to delete your fork. To delete a fork
 You have now forked a repository. Alright, now git to work.
 
 # Git Workflow
-In order for us to leverage Git to its full potential, we have implemented a Git-oriented workflow.  This requires developers to adhere to a few rules regarding branch names and merge requests.  A full description of the workflow we use can be found here:  
+In order for us to leverage Git to its full potential, we have implemented a Git-oriented workflow.  This requires developers to adhere to a few rules regarding branch names and merge requests.  A full description of the workflow we use can be found here: https://github.com/UW-Hydro/VIC/wiki/Git-Workflow
 
 
 
