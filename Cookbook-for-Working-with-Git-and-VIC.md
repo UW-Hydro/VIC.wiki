@@ -6,7 +6,7 @@ Git is a version control tool that we use to...
 * to distribute official and bleeding edge releases of the model source code.
 
 ## VIC for Model users (non developers)
-In general, if you are only going to be using the model and not working directly on the source code, you may just download the model either from out website (insert html here), from our code page (link here).  Additionally archived tags and releases may be found (here).  
+In general, if you are only going to be using the model and not working directly on the source code, you may just download the model either from our website ([link](http://www.hydro.washington.edu/Lettenmaier/Models/VIC/SourceCode/Download.shtml)), from our code page ([link](https://github.com/UW-Hydro/VIC)).  Additionally archived tags and releases may be found ([link](https://github.com/UW-Hydro/VIC/tags)).  
 
 ## VIC for Developers
 If you plan on contributing to model development or would like a systematic way to incorporate updates to the VIC source code, we encourage you to use Git.  The following sections are designed to get you started using git and working with the VIC source code repository.
